@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ccla1p7l1af6e"
+path="res://.godot/imported/Synth Music Mix _ 30-Minute Original Chillwave and Synthwave Compilation [d66IH2Jvmho].mp3-fec2faa6b5bcdc05987f2279813c4a92.mp3str"
+
+[deps]
+
+source_file="res://Assets/Music/Synth Music Mix _ 30-Minute Original Chillwave and Synthwave Compilation [d66IH2Jvmho].mp3"
+dest_files=["res://.godot/imported/Synth Music Mix _ 30-Minute Original Chillwave and Synthwave Compilation [d66IH2Jvmho].mp3-fec2faa6b5bcdc05987f2279813c4a92.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

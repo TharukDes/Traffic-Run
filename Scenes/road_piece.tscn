@@ -1,0 +1,2142 @@
+[gd_scene format=3 uid="uid://c4hx0qblvcrqn"]
+
+[ext_resource type="Script" uid="uid://dk8f364xg3prs" path="res://Scripts/road_piece.gd" id="1_n63l1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tcpqt"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_n63l1"]
+size = Vector3(3, 0.2, 20)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bp3kt"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_bud5k"]
+size = Vector3(0.025, 0.2, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n63l1"]
+albedo_color = Color(0, 0.29, 0.17399997, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bp3kt"]
+material = SubResource("StandardMaterial3D_n63l1")
+size = Vector3(6, 0.4, 20)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bmw57"]
+albedo_color = Color(0.45777726, 0.582242, 0.28552195, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_03410"]
+material = SubResource("StandardMaterial3D_bmw57")
+size = Vector3(2.665, 3, 1.925)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0tv6c"]
+albedo_color = Color(0.3372549, 0.5568628, 0.5568628, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_1tewf"]
+material = SubResource("StandardMaterial3D_0tv6c")
+size = Vector2(0.3, 0.3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mp36t"]
+albedo_color = Color(0, 0.25, 0.14583331, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lhtdo"]
+material = SubResource("StandardMaterial3D_mp36t")
+size = Vector3(1, 0.39, 0.3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5g5k1"]
+albedo_color = Color(0.39477667, 0.21690354, 0, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_njl6f"]
+material = SubResource("StandardMaterial3D_5g5k1")
+size = Vector2(0.7, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_njl6f"]
+albedo_color = Color(0, 0.43100885, 0.3940314, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_sebtc"]
+material = SubResource("StandardMaterial3D_njl6f")
+size = Vector2(1, 1.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1tewf"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_mp36t"]
+material = SubResource("StandardMaterial3D_1tewf")
+size = Vector2(0.07, 0.07)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lhtdo"]
+albedo_color = Color(0.3294319, 0.1697368, 7.219613e-08, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_5g5k1"]
+material = SubResource("StandardMaterial3D_lhtdo")
+size = Vector2(0.7, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qeqgb"]
+albedo_color = Color(0.5407674, 0.5366872, 0.47348148, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bmw57"]
+material = SubResource("StandardMaterial3D_qeqgb")
+size = Vector3(2.665, 3, 1.925)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_03410"]
+albedo_color = Color(0.21290961, 0.41335136, 0.33317629, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ev6pm"]
+material = SubResource("StandardMaterial3D_03410")
+size = Vector3(2.665, 3, 1.925)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6813h"]
+albedo_color = Color(0.53918576, 0.35690334, 0.29031265, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_quiyu"]
+material = SubResource("StandardMaterial3D_6813h")
+size = Vector3(2.665, 3, 1.925)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sebtc"]
+albedo_color = Color(0.3254902, 0.29803923, 0.27450982, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8wpra"]
+material = SubResource("StandardMaterial3D_sebtc")
+size = Vector3(2.665, 1.65, 1.925)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_7m8ff"]
+size = Vector2(0.7, 0.4)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_5u8cs"]
+size = Vector2(0.7, 0.4)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_fthi3"]
+size = Vector2(0.7, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8wpra"]
+albedo_color = Color(0.33598346, 0.20206198, 0.081383415, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1tewf"]
+material = SubResource("StandardMaterial3D_8wpra")
+size = Vector3(3, 0.1, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vf3m5"]
+albedo_color = Color(0.2064983, 0.18706971, 0.17040795, 1)
+
+[sub_resource type="PrismMesh" id="PrismMesh_mp36t"]
+material = SubResource("StandardMaterial3D_vf3m5")
+size = Vector3(2.505, 0.895, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bud5k"]
+albedo_color = Color(0.7184196, 0.47526938, 0.12017753, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0tv6c"]
+material = SubResource("StandardMaterial3D_bud5k")
+size = Vector3(2.665, 3, 1.925)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5u8cs"]
+albedo_color = Color(0.41069734, 0.5984633, 0.44974202, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_fthi3"]
+material = SubResource("StandardMaterial3D_5u8cs")
+size = Vector3(2.665, 3, 1.925)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7m8ff"]
+albedo_color = Color(0.3779188, 0.37791887, 0.37791884, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5u8cs"]
+material = SubResource("StandardMaterial3D_7m8ff")
+size = Vector3(2.665, 3, 1.925)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fthi3"]
+albedo_color = Color(0.066323, 0.27683133, 0.33156767, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qeqgb"]
+material = SubResource("StandardMaterial3D_fthi3")
+size = Vector3(2.665, 3, 1.925)
+
+[node name="RoadPiece" type="Node3D" unique_id=1465922977 groups=["Road"]]
+script = ExtResource("1_n63l1")
+
+[node name="RoadMesh" type="MeshInstance3D" parent="." unique_id=1961739360]
+material_override = SubResource("StandardMaterial3D_tcpqt")
+mesh = SubResource("BoxMesh_n63l1")
+
+[node name="LaneDivider1" type="Node3D" parent="." unique_id=1385900216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 0)
+
+[node name="Dash1" type="MeshInstance3D" parent="LaneDivider1" unique_id=812483233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 4.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash2" type="MeshInstance3D" parent="LaneDivider1" unique_id=763517425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 3.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash3" type="MeshInstance3D" parent="LaneDivider1" unique_id=78960208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 2.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash4" type="MeshInstance3D" parent="LaneDivider1" unique_id=585999018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 1.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash5" type="MeshInstance3D" parent="LaneDivider1" unique_id=562135327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash6" type="MeshInstance3D" parent="LaneDivider1" unique_id=1126574320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -0.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash7" type="MeshInstance3D" parent="LaneDivider1" unique_id=586663765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -1.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash8" type="MeshInstance3D" parent="LaneDivider1" unique_id=1465812247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -2.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash9" type="MeshInstance3D" parent="LaneDivider1" unique_id=1118986452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -3.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash10" type="MeshInstance3D" parent="LaneDivider1" unique_id=2115043070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -4.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash11" type="MeshInstance3D" parent="LaneDivider1" unique_id=675832102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -5.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash12" type="MeshInstance3D" parent="LaneDivider1" unique_id=1639448304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -6.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash13" type="MeshInstance3D" parent="LaneDivider1" unique_id=669080162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -7.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash14" type="MeshInstance3D" parent="LaneDivider1" unique_id=332871805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -8.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash15" type="MeshInstance3D" parent="LaneDivider1" unique_id=1780107167]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -9.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash16" type="MeshInstance3D" parent="LaneDivider1" unique_id=876724485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 5.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash17" type="MeshInstance3D" parent="LaneDivider1" unique_id=879795712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 6.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash18" type="MeshInstance3D" parent="LaneDivider1" unique_id=1496842433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 7.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash19" type="MeshInstance3D" parent="LaneDivider1" unique_id=1969488257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 8.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash20" type="MeshInstance3D" parent="LaneDivider1" unique_id=466417006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 9.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="LaneDivider2" type="Node3D" parent="." unique_id=230793171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0)
+
+[node name="Dash1" type="MeshInstance3D" parent="LaneDivider2" unique_id=724292431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 4.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash2" type="MeshInstance3D" parent="LaneDivider2" unique_id=563440188]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 3.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash3" type="MeshInstance3D" parent="LaneDivider2" unique_id=832967838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 2.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash4" type="MeshInstance3D" parent="LaneDivider2" unique_id=382161600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 1.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash5" type="MeshInstance3D" parent="LaneDivider2" unique_id=703491273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash6" type="MeshInstance3D" parent="LaneDivider2" unique_id=579042493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -0.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash7" type="MeshInstance3D" parent="LaneDivider2" unique_id=1734163851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -1.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash8" type="MeshInstance3D" parent="LaneDivider2" unique_id=1872899693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -2.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash9" type="MeshInstance3D" parent="LaneDivider2" unique_id=1166160127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -3.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash10" type="MeshInstance3D" parent="LaneDivider2" unique_id=1634481053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -4.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash11" type="MeshInstance3D" parent="LaneDivider2" unique_id=270050594]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -5.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash12" type="MeshInstance3D" parent="LaneDivider2" unique_id=134930119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -6.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash13" type="MeshInstance3D" parent="LaneDivider2" unique_id=566213756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -7.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash14" type="MeshInstance3D" parent="LaneDivider2" unique_id=334660906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -8.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash15" type="MeshInstance3D" parent="LaneDivider2" unique_id=721443721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -9.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash16" type="MeshInstance3D" parent="LaneDivider2" unique_id=1781574463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 5.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash17" type="MeshInstance3D" parent="LaneDivider2" unique_id=1193536200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 6.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash18" type="MeshInstance3D" parent="LaneDivider2" unique_id=6210032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 7.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash19" type="MeshInstance3D" parent="LaneDivider2" unique_id=460220207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 8.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="Dash20" type="MeshInstance3D" parent="LaneDivider2" unique_id=1390759986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 9.5)
+material_override = SubResource("StandardMaterial3D_bp3kt")
+mesh = SubResource("BoxMesh_bud5k")
+
+[node name="LeftCurb" type="MeshInstance3D" parent="." unique_id=1085640517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, 0)
+mesh = SubResource("BoxMesh_bp3kt")
+
+[node name="RightCurb" type="MeshInstance3D" parent="." unique_id=22673406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, 0)
+mesh = SubResource("BoxMesh_bp3kt")
+
+[node name="LeftBuildings" type="Node3D" parent="." unique_id=615119495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.84002066)
+
+[node name="YellowBuilding" type="Node3D" parent="LeftBuildings" unique_id=93616960]
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding" unique_id=1535783808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 1.3631167, -0.02765286)
+mesh = SubResource("BoxMesh_03410")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings/YellowBuilding/Building" unique_id=861907400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.059202194, 0, 0)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows" unique_id=338127568]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows" unique_id=2093194506]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows" unique_id=472358563]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows" unique_id=1348763029]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows" unique_id=1855596945]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows" unique_id=911753183]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows" unique_id=1033944136]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows" unique_id=1626179498]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows" unique_id=1245993330]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Windows2" type="Node3D" parent="LeftBuildings/YellowBuilding/Building" unique_id=1012641663]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, 0, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=1551785984]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=1643351573]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=1584085211]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=781723276]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=427829827]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=677072175]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=63560911]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=54965855]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=905105604]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window10" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=1805747541]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window11" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=1068614118]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window12" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=1370939767]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window13" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=1637575318]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window14" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=2013066704]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window15" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Building/Windows2" unique_id=2022650783]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings/YellowBuilding" unique_id=396547487]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Bushes" unique_id=427643365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Bushes" unique_id=30244628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Bushes" unique_id=1556805815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush4" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Bushes" unique_id=1215757868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush7" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Bushes" unique_id=1990665798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Bushes" unique_id=950551735]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Bushes" unique_id=31792802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Bushes" unique_id=1040050263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Bushes" unique_id=1548714146]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, 0.54088575)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Bushes" unique_id=821465932]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, -0.5380041)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding" unique_id=181080323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Pool" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding" unique_id=1960882879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8336143, 0.21242386, 0)
+mesh = SubResource("PlaneMesh_sebtc")
+
+[node name="Door" type="Node3D" parent="LeftBuildings/YellowBuilding" unique_id=833851830]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Door" unique_id=1302002069]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Door" unique_id=1290561993]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="Door2" type="Node3D" parent="LeftBuildings/YellowBuilding" unique_id=2002552274]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.8038073, 0, 0)
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Door2" unique_id=505149330]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding/Door2" unique_id=244640069]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="YellowBuilding2" type="Node3D" parent="LeftBuildings" unique_id=1009898621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9.522139)
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2" unique_id=835850587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 1.3631167, -0.02765286)
+mesh = SubResource("BoxMesh_bmw57")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings/YellowBuilding2/Building" unique_id=1130039668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.059202194, 0, 0)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows" unique_id=364263613]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows" unique_id=813415462]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows" unique_id=1422381270]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows" unique_id=1807415145]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows" unique_id=493322486]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows" unique_id=1540412934]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows" unique_id=1276209639]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows" unique_id=589145278]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows" unique_id=2141272500]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Windows2" type="Node3D" parent="LeftBuildings/YellowBuilding2/Building" unique_id=460146426]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, 0, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=349217406]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=142408166]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=86613796]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=647624136]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=1659246874]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=1649611499]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=1104201765]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=1150106947]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=1195570004]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window10" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=773741397]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window11" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=1912183618]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window12" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=81318476]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window13" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=618437502]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window14" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=295706758]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window15" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Building/Windows2" unique_id=505161840]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings/YellowBuilding2" unique_id=1672736111]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Bushes" unique_id=923765831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Bushes" unique_id=1377715483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Bushes" unique_id=1458172133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush4" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Bushes" unique_id=669067076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush7" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Bushes" unique_id=329980774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Bushes" unique_id=2034978666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Bushes" unique_id=1801316710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Bushes" unique_id=855315432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Bushes" unique_id=2054653039]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, 0.54088575)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Bushes" unique_id=510431347]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, -0.5380041)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2" unique_id=803894616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Pool" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2" unique_id=1851607150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8336143, 0.21242386, 0)
+mesh = SubResource("PlaneMesh_sebtc")
+
+[node name="Door" type="Node3D" parent="LeftBuildings/YellowBuilding2" unique_id=1951392743]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Door" unique_id=877375287]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Door" unique_id=1731802979]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="Door2" type="Node3D" parent="LeftBuildings/YellowBuilding2" unique_id=1309472777]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.8038073, 0, 0)
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Door2" unique_id=1136410012]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings/YellowBuilding2/Door2" unique_id=1196216273]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="GreyBuilding" type="Node3D" parent="LeftBuildings" unique_id=1587607525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.500429)
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding" unique_id=1739675350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 1.3631167, -0.02765286)
+mesh = SubResource("BoxMesh_ev6pm")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings/GreyBuilding/Building" unique_id=1398445914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.059202194, 0, 0)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows" unique_id=747766168]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows" unique_id=1960589149]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows" unique_id=1832390217]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows" unique_id=1786424182]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows" unique_id=1795352933]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows" unique_id=570076083]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows" unique_id=727895412]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows" unique_id=98787430]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows" unique_id=83073484]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Windows2" type="Node3D" parent="LeftBuildings/GreyBuilding/Building" unique_id=751276691]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, 0, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=1915537134]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=42086869]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=9437131]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=360955474]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=1302159861]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=2108832111]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=401596729]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=1014275704]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=1233382270]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window10" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=532190235]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window11" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=216933176]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window12" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=836646320]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window13" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=1558659797]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window14" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=1057143832]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window15" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Building/Windows2" unique_id=919508116]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings/GreyBuilding" unique_id=962583836]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Bushes" unique_id=1294671676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Bushes" unique_id=1301655649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Bushes" unique_id=1873037025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush4" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Bushes" unique_id=1445781924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush7" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Bushes" unique_id=2007721063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Bushes" unique_id=1390415964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Bushes" unique_id=1373030574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Bushes" unique_id=172808702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Bushes" unique_id=145564928]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, 0.54088575)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Bushes" unique_id=1604153590]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, -0.5380041)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding" unique_id=670023890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Pool" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding" unique_id=494648794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8336143, 0.21242386, 0)
+mesh = SubResource("PlaneMesh_sebtc")
+
+[node name="Door" type="Node3D" parent="LeftBuildings/GreyBuilding" unique_id=147421566]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Door" unique_id=543339550]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Door" unique_id=1407924174]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="Door2" type="Node3D" parent="LeftBuildings/GreyBuilding" unique_id=1584047422]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.8038073, 0, 0)
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Door2" unique_id=154480125]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding/Door2" unique_id=2087716178]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="GreyBuilding2" type="Node3D" parent="LeftBuildings" unique_id=1794714377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.4042559)
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2" unique_id=1670636867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 1.3631167, -0.02765286)
+mesh = SubResource("BoxMesh_quiyu")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings/GreyBuilding2/Building" unique_id=1501557657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.059202194, 0, 0)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows" unique_id=1842908645]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows" unique_id=550215385]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows" unique_id=194136206]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows" unique_id=2128993358]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows" unique_id=172766385]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows" unique_id=1192504539]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows" unique_id=1493641274]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows" unique_id=1021114037]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows" unique_id=1607960543]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Windows2" type="Node3D" parent="LeftBuildings/GreyBuilding2/Building" unique_id=1475046440]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, 0, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=44803983]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=54662384]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=1367568766]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=582357698]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=1616461076]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=1490738698]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=924902406]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=988926423]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=619300335]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window10" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=1791086830]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window11" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=873013663]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window12" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=1034871493]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window13" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=10910478]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window14" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=674648597]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window15" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Building/Windows2" unique_id=362692129]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings/GreyBuilding2" unique_id=1530453602]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Bushes" unique_id=1240638697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Bushes" unique_id=1455753789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Bushes" unique_id=265445716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush4" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Bushes" unique_id=482543528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush7" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Bushes" unique_id=331945365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Bushes" unique_id=2090387832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Bushes" unique_id=1438721073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Bushes" unique_id=2018187742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Bushes" unique_id=466163240]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, 0.54088575)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Bushes" unique_id=210290153]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, -0.5380041)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2" unique_id=1403015945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Pool" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2" unique_id=2085004214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8336143, 0.21242386, 0)
+mesh = SubResource("PlaneMesh_sebtc")
+
+[node name="Door" type="Node3D" parent="LeftBuildings/GreyBuilding2" unique_id=1414064588]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Door" unique_id=1109315273]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Door" unique_id=747233125]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="Door2" type="Node3D" parent="LeftBuildings/GreyBuilding2" unique_id=100538486]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.8038073, 0, 0)
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Door2" unique_id=91221776]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings/GreyBuilding2/Door2" unique_id=1638900942]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="House" type="Node3D" parent="LeftBuildings" unique_id=976020355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.3410535)
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings/House" unique_id=246958245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 0.91460943, -0.02765274)
+mesh = SubResource("BoxMesh_8wpra")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings/House/Building" unique_id=888994496]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, -0.6990206, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings/House/Building/Windows" unique_id=358433110]
+transform = Transform3D(-4.371138e-08, 0.9999999, 0, -0.9999999, -4.371138e-08, 0, 0, -3.5527137e-15, 1, 1.401, 0.79999995, 0.68000007)
+mesh = SubResource("PlaneMesh_7m8ff")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings/House/Building/Windows" unique_id=385972029]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.8, 0.028)
+mesh = SubResource("PlaneMesh_5u8cs")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings/House/Building/Windows" unique_id=1194668844]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.8, -0.65)
+mesh = SubResource("PlaneMesh_fthi3")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings/House" unique_id=1955374113]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings/House/Bushes" unique_id=694307144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings/House/Bushes" unique_id=1489871975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings/House/Bushes" unique_id=1056313642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings/House/Bushes" unique_id=39104468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings/House/Bushes" unique_id=103255430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings/House/Bushes" unique_id=1429660894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings/House/Bushes" unique_id=1815252080]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.6337533, 0.39126587, 0.5408857)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings/House/Bushes" unique_id=764585161]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.6337533, 0.39126587, -0.53800416)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings/House" unique_id=1627262069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Door" type="Node3D" parent="LeftBuildings/House" unique_id=1101543541]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings/House/Door" unique_id=916721842]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings/House/Door" unique_id=1370053545]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="LeftRoof" type="MeshInstance3D" parent="LeftBuildings/House" unique_id=1310937119]
+transform = Transform3D(1, 0, 0, 0, 0.7843543, -0.62031305, 0, 0.62031305, 0.7843543, -3.3832047, 2.0542545, 0.6349988)
+mesh = SubResource("BoxMesh_1tewf")
+
+[node name="RightRoof" type="MeshInstance3D" parent="LeftBuildings/House" unique_id=1831959979]
+transform = Transform3D(1, 0, 0, 0, 0.7880108, 0.6156615, 0, -0.6156615, 0.7880108, -3.383, 2.054, -0.635)
+mesh = SubResource("BoxMesh_1tewf")
+
+[node name="RoofTop" type="MeshInstance3D" parent="LeftBuildings/House" unique_id=2059920961]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.3901484, 2.056232, 0)
+mesh = SubResource("PrismMesh_mp36t")
+
+[node name="House2" type="Node3D" parent="LeftBuildings" unique_id=1943302385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.1108823)
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings/House2" unique_id=551068475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 0.91460943, -0.02765274)
+mesh = SubResource("BoxMesh_8wpra")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings/House2/Building" unique_id=2021484739]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, -0.6990206, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings/House2/Building/Windows" unique_id=1710049630]
+transform = Transform3D(-4.371138e-08, 0.9999999, 0, -0.9999999, -4.371138e-08, 0, 0, -3.5527137e-15, 1, 1.401, 0.79999995, 0.68000007)
+mesh = SubResource("PlaneMesh_7m8ff")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings/House2/Building/Windows" unique_id=470371697]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.8, 0.028)
+mesh = SubResource("PlaneMesh_5u8cs")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings/House2/Building/Windows" unique_id=1851472969]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.8, -0.65)
+mesh = SubResource("PlaneMesh_fthi3")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings/House2" unique_id=327560490]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings/House2/Bushes" unique_id=1977991719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings/House2/Bushes" unique_id=553053197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings/House2/Bushes" unique_id=997107524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings/House2/Bushes" unique_id=1397176211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings/House2/Bushes" unique_id=2044199952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings/House2/Bushes" unique_id=1374902820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings/House2/Bushes" unique_id=593968645]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.6337533, 0.39126587, 0.5408857)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings/House2/Bushes" unique_id=1050217544]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.6337533, 0.39126587, -0.53800416)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings/House2" unique_id=425845425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Door" type="Node3D" parent="LeftBuildings/House2" unique_id=1751820387]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings/House2/Door" unique_id=148513831]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings/House2/Door" unique_id=721519989]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="LeftRoof" type="MeshInstance3D" parent="LeftBuildings/House2" unique_id=699368814]
+transform = Transform3D(1, 0, 0, 0, 0.7843543, -0.62031305, 0, 0.62031305, 0.7843543, -3.3832047, 2.0542545, 0.6349988)
+mesh = SubResource("BoxMesh_1tewf")
+
+[node name="RightRoof" type="MeshInstance3D" parent="LeftBuildings/House2" unique_id=323620119]
+transform = Transform3D(1, 0, 0, 0, 0.7880108, 0.6156615, 0, -0.6156615, 0.7880108, -3.383, 2.054, -0.635)
+mesh = SubResource("BoxMesh_1tewf")
+
+[node name="RoofTop" type="MeshInstance3D" parent="LeftBuildings/House2" unique_id=149136923]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.3901484, 2.056232, 0)
+mesh = SubResource("PrismMesh_mp36t")
+
+[node name="LeftBuildings2" type="Node3D" parent="." unique_id=2048974297]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 1.0358777)
+
+[node name="YellowBuilding" type="Node3D" parent="LeftBuildings2" unique_id=18437346]
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding" unique_id=717017767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 1.3631167, -0.02765286)
+mesh = SubResource("BoxMesh_0tv6c")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings2/YellowBuilding/Building" unique_id=142572177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.059202194, 0, 0)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows" unique_id=941189196]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows" unique_id=1141454787]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows" unique_id=1066773730]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows" unique_id=332165926]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows" unique_id=1171290254]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows" unique_id=409939025]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows" unique_id=21400733]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows" unique_id=294225876]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows" unique_id=1576269552]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Windows2" type="Node3D" parent="LeftBuildings2/YellowBuilding/Building" unique_id=1049559975]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, 0, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=1250654618]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=1599293649]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=391088913]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=1273966359]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=1706784759]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=823077231]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=1197419507]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=1459470956]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=1003232341]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window10" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=1465547806]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window11" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=308321781]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window12" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=2131068686]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window13" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=764251620]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window14" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=887831207]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window15" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Building/Windows2" unique_id=793972922]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings2/YellowBuilding" unique_id=1528218183]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Bushes" unique_id=1258505679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Bushes" unique_id=323700813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Bushes" unique_id=812730484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush4" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Bushes" unique_id=297927695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush7" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Bushes" unique_id=707017219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Bushes" unique_id=980216751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Bushes" unique_id=1872913737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Bushes" unique_id=1438054290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Bushes" unique_id=2070148108]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, 0.54088575)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Bushes" unique_id=998736089]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, -0.5380041)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding" unique_id=1910978484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Pool" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding" unique_id=57466477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8336143, 0.21242386, 0)
+mesh = SubResource("PlaneMesh_sebtc")
+
+[node name="Door" type="Node3D" parent="LeftBuildings2/YellowBuilding" unique_id=1367319629]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Door" unique_id=1791636214]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Door" unique_id=916363490]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="Door2" type="Node3D" parent="LeftBuildings2/YellowBuilding" unique_id=151927726]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.8038073, 0, 0)
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Door2" unique_id=2017690027]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding/Door2" unique_id=636579190]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="YellowBuilding2" type="Node3D" parent="LeftBuildings2" unique_id=1129702307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9.522139)
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2" unique_id=1714720177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 1.3631167, -0.02765286)
+mesh = SubResource("BoxMesh_fthi3")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings2/YellowBuilding2/Building" unique_id=991026925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.059202194, 0, 0)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows" unique_id=327468346]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows" unique_id=1511937363]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows" unique_id=533695076]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows" unique_id=1358109439]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows" unique_id=575150538]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows" unique_id=1615271786]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows" unique_id=1971293042]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows" unique_id=790073050]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows" unique_id=767471425]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Windows2" type="Node3D" parent="LeftBuildings2/YellowBuilding2/Building" unique_id=2045802602]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, 0, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=2092303500]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=1601002370]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=1992295224]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=1896074353]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=1958288515]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=986639193]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=1387504498]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=184687499]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=1450451734]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window10" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=699233829]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window11" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=403894010]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window12" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=844233064]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window13" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=942060777]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window14" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=1960273784]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window15" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Building/Windows2" unique_id=1405821375]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings2/YellowBuilding2" unique_id=1267993619]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Bushes" unique_id=1540014832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Bushes" unique_id=1939185039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Bushes" unique_id=1225033681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush4" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Bushes" unique_id=966180122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush7" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Bushes" unique_id=979146930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Bushes" unique_id=1710641753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Bushes" unique_id=1928930111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Bushes" unique_id=256684185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Bushes" unique_id=1070734828]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, 0.54088575)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Bushes" unique_id=221136469]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, -0.5380041)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2" unique_id=1989984818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Pool" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2" unique_id=1281728662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8336143, 0.21242386, 0)
+mesh = SubResource("PlaneMesh_sebtc")
+
+[node name="Door" type="Node3D" parent="LeftBuildings2/YellowBuilding2" unique_id=604073295]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Door" unique_id=313465885]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Door" unique_id=1053005075]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="Door2" type="Node3D" parent="LeftBuildings2/YellowBuilding2" unique_id=836749237]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.8038073, 0, 0)
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Door2" unique_id=2098699214]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings2/YellowBuilding2/Door2" unique_id=363123702]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="GreyBuilding" type="Node3D" parent="LeftBuildings2" unique_id=1500534766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.500429)
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding" unique_id=242787848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 1.3631167, -0.02765286)
+mesh = SubResource("BoxMesh_5u8cs")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings2/GreyBuilding/Building" unique_id=1246694900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.059202194, 0, 0)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows" unique_id=1335204029]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows" unique_id=1074858913]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows" unique_id=1138852886]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows" unique_id=124946582]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows" unique_id=2144262704]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows" unique_id=1814823764]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows" unique_id=1022522793]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows" unique_id=930047436]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows" unique_id=744162868]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Windows2" type="Node3D" parent="LeftBuildings2/GreyBuilding/Building" unique_id=361510211]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, 0, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=1959432859]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=2101546331]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=1088440460]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=497044413]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=626317540]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=1234505332]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=1838065365]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=1609006044]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=554345532]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window10" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=1401877095]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window11" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=2077317000]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window12" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=353544971]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window13" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=473754675]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window14" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=588492085]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window15" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Building/Windows2" unique_id=2050989392]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings2/GreyBuilding" unique_id=1960237786]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Bushes" unique_id=1835716643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Bushes" unique_id=1647450029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Bushes" unique_id=1667636742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush4" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Bushes" unique_id=1253173863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush7" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Bushes" unique_id=572812917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Bushes" unique_id=2142482042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Bushes" unique_id=1591595557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Bushes" unique_id=86177107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Bushes" unique_id=1603390981]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, 0.54088575)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Bushes" unique_id=822646866]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, -0.5380041)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding" unique_id=470147632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Pool" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding" unique_id=1089474584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8336143, 0.21242386, 0)
+mesh = SubResource("PlaneMesh_sebtc")
+
+[node name="Door" type="Node3D" parent="LeftBuildings2/GreyBuilding" unique_id=529363646]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Door" unique_id=906468303]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Door" unique_id=134853174]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="Door2" type="Node3D" parent="LeftBuildings2/GreyBuilding" unique_id=1422324243]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.8038073, 0, 0)
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Door2" unique_id=68420855]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding/Door2" unique_id=1453470108]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="GreyBuilding2" type="Node3D" parent="LeftBuildings2" unique_id=637294677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.4042559)
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2" unique_id=319745252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 1.3631167, -0.02765286)
+mesh = SubResource("BoxMesh_qeqgb")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings2/GreyBuilding2/Building" unique_id=2065849859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.059202194, 0, 0)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows" unique_id=156857145]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows" unique_id=1198074808]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows" unique_id=698720764]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows" unique_id=882017913]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows" unique_id=868621109]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows" unique_id=1546351246]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows" unique_id=285444151]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows" unique_id=1158303713]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows" unique_id=1828653890]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Windows2" type="Node3D" parent="LeftBuildings2/GreyBuilding2/Building" unique_id=418608111]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, 0, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1357380529]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=494865836]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1964845083]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window4" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1106829042]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window5" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1841237229]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window6" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1845959097]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window7" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1424387042]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.528)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window8" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=170102462]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 0.028)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window9" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1550659080]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.472)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window10" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1960354954]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window11" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1450997822]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window12" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1088509859]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, -0.94404984)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window13" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=629809407]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 1, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window14" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=128149399]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.5, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Window15" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Building/Windows2" unique_id=1030327995]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0, 1.0271964)
+mesh = SubResource("PlaneMesh_1tewf")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings2/GreyBuilding2" unique_id=474201908]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Bushes" unique_id=224929494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Bushes" unique_id=261809814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Bushes" unique_id=186750640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush4" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Bushes" unique_id=116068403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush7" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Bushes" unique_id=309923079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.282116, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Bushes" unique_id=1240028845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Bushes" unique_id=101726412]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Bushes" unique_id=73601423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Bushes" unique_id=910286525]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, 0.54088575)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Bushes" unique_id=1299149744]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -6.9412317, 0.39126587, -0.5380041)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2" unique_id=306329227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Pool" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2" unique_id=294726398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8336143, 0.21242386, 0)
+mesh = SubResource("PlaneMesh_sebtc")
+
+[node name="Door" type="Node3D" parent="LeftBuildings2/GreyBuilding2" unique_id=1935758387]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Door" unique_id=1680447067]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Door" unique_id=387957451]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="Door2" type="Node3D" parent="LeftBuildings2/GreyBuilding2" unique_id=550852571]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.8038073, 0, 0)
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Door2" unique_id=225891547]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings2/GreyBuilding2/Door2" unique_id=1770462974]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="House" type="Node3D" parent="LeftBuildings2" unique_id=234734790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.3410535)
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings2/House" unique_id=731140671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 0.91460943, -0.02765274)
+mesh = SubResource("BoxMesh_8wpra")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings2/House/Building" unique_id=1087713676]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, -0.6990206, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings2/House/Building/Windows" unique_id=1170020421]
+transform = Transform3D(-4.371138e-08, 0.9999999, 0, -0.9999999, -4.371138e-08, 0, 0, -3.5527137e-15, 1, 1.401, 0.79999995, 0.68000007)
+mesh = SubResource("PlaneMesh_7m8ff")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings2/House/Building/Windows" unique_id=1724337392]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.8, 0.028)
+mesh = SubResource("PlaneMesh_5u8cs")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings2/House/Building/Windows" unique_id=422220028]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.8, -0.65)
+mesh = SubResource("PlaneMesh_fthi3")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings2/House" unique_id=1890131392]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings2/House/Bushes" unique_id=805034001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings2/House/Bushes" unique_id=379353342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings2/House/Bushes" unique_id=523515338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings2/House/Bushes" unique_id=908993929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings2/House/Bushes" unique_id=1773823529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings2/House/Bushes" unique_id=1371187643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings2/House/Bushes" unique_id=898660936]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.6337533, 0.39126587, 0.5408857)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings2/House/Bushes" unique_id=1355468165]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.6337533, 0.39126587, -0.53800416)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings2/House" unique_id=147726965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Door" type="Node3D" parent="LeftBuildings2/House" unique_id=970938329]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings2/House/Door" unique_id=2013576943]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings2/House/Door" unique_id=1104958455]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="LeftRoof" type="MeshInstance3D" parent="LeftBuildings2/House" unique_id=660939147]
+transform = Transform3D(1, 0, 0, 0, 0.7843543, -0.62031305, 0, 0.62031305, 0.7843543, -3.3832047, 2.0542545, 0.6349988)
+mesh = SubResource("BoxMesh_1tewf")
+
+[node name="RightRoof" type="MeshInstance3D" parent="LeftBuildings2/House" unique_id=254266748]
+transform = Transform3D(1, 0, 0, 0, 0.7880108, 0.6156615, 0, -0.6156615, 0.7880108, -3.383, 2.054, -0.635)
+mesh = SubResource("BoxMesh_1tewf")
+
+[node name="RoofTop" type="MeshInstance3D" parent="LeftBuildings2/House" unique_id=2016806731]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.3901484, 2.056232, 0)
+mesh = SubResource("PrismMesh_mp36t")
+
+[node name="House2" type="Node3D" parent="LeftBuildings2" unique_id=1770778905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.1108823)
+
+[node name="Building" type="MeshInstance3D" parent="LeftBuildings2/House2" unique_id=1335574233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4008543, 0.91460943, -0.02765274)
+mesh = SubResource("BoxMesh_8wpra")
+
+[node name="Windows" type="Node3D" parent="LeftBuildings2/House2/Building" unique_id=1267590597]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.010270357, -0.6990206, -0.4369781)
+
+[node name="Window1" type="MeshInstance3D" parent="LeftBuildings2/House2/Building/Windows" unique_id=671050981]
+transform = Transform3D(-4.371138e-08, 0.9999999, 0, -0.9999999, -4.371138e-08, 0, 0, -3.5527137e-15, 1, 1.401, 0.79999995, 0.68000007)
+mesh = SubResource("PlaneMesh_7m8ff")
+
+[node name="Window2" type="MeshInstance3D" parent="LeftBuildings2/House2/Building/Windows" unique_id=1236095134]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.8, 0.028)
+mesh = SubResource("PlaneMesh_5u8cs")
+
+[node name="Window3" type="MeshInstance3D" parent="LeftBuildings2/House2/Building/Windows" unique_id=504963057]
+transform = Transform3D(-4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0, 1, 1.401, 0.8, -0.65)
+mesh = SubResource("PlaneMesh_fthi3")
+
+[node name="Bushes" type="Node3D" parent="LeftBuildings2/House2" unique_id=979493093]
+
+[node name="Bush" type="MeshInstance3D" parent="LeftBuildings2/House2/Bushes" unique_id=1667177027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.446095, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush2" type="MeshInstance3D" parent="LeftBuildings2/House2/Bushes" unique_id=1851877062]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6961982, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush3" type="MeshInstance3D" parent="LeftBuildings2/House2/Bushes" unique_id=782690412]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.996006, 0.39126587, 1.0559136)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush8" type="MeshInstance3D" parent="LeftBuildings2/House2/Bushes" unique_id=1639555550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0525064, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush9" type="MeshInstance3D" parent="LeftBuildings2/House2/Bushes" unique_id=1920094906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7834897, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush10" type="MeshInstance3D" parent="LeftBuildings2/House2/Bushes" unique_id=1969029810]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4771934, 0.39126587, -1.1572679)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush5" type="MeshInstance3D" parent="LeftBuildings2/House2/Bushes" unique_id=1374317707]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.6337533, 0.39126587, 0.5408857)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="Bush6" type="MeshInstance3D" parent="LeftBuildings2/House2/Bushes" unique_id=1923260468]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.6337533, 0.39126587, -0.53800416)
+mesh = SubResource("BoxMesh_lhtdo")
+
+[node name="EntrancePath" type="MeshInstance3D" parent="LeftBuildings2/House2" unique_id=642325076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8591807, 0.20426553, 0)
+mesh = SubResource("PlaneMesh_njl6f")
+
+[node name="Door" type="Node3D" parent="LeftBuildings2/House2" unique_id=1377210595]
+
+[node name="DoorKnob" type="MeshInstance3D" parent="LeftBuildings2/House2/Door" unique_id=553402761]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0654955, 0.49634987, -0.1719068)
+mesh = SubResource("PlaneMesh_mp36t")
+
+[node name="Door" type="MeshInstance3D" parent="LeftBuildings2/House2/Door" unique_id=1245495131]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -2.0682392, 0.5448966, -0.02765286)
+mesh = SubResource("PlaneMesh_5g5k1")
+
+[node name="LeftRoof" type="MeshInstance3D" parent="LeftBuildings2/House2" unique_id=1952167148]
+transform = Transform3D(1, 0, 0, 0, 0.7843543, -0.62031305, 0, 0.62031305, 0.7843543, -3.3832047, 2.0542545, 0.6349988)
+mesh = SubResource("BoxMesh_1tewf")
+
+[node name="RightRoof" type="MeshInstance3D" parent="LeftBuildings2/House2" unique_id=1526284984]
+transform = Transform3D(1, 0, 0, 0, 0.7880108, 0.6156615, 0, -0.6156615, 0.7880108, -3.383, 2.054, -0.635)
+mesh = SubResource("BoxMesh_1tewf")
+
+[node name="RoofTop" type="MeshInstance3D" parent="LeftBuildings2/House2" unique_id=1733773326]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.3901484, 2.056232, 0)
+mesh = SubResource("PrismMesh_mp36t")

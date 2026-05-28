@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://dopp27rilr66t"]
+
+[ext_resource type="PackedScene" uid="uid://c4hx0qblvcrqn" path="res://Scenes/road_piece.tscn" id="1_ebmjs"]
+[ext_resource type="PackedScene" uid="uid://edh27paacdab" path="res://Scenes/car.tscn" id="2_qxrlw"]
+[ext_resource type="Script" uid="uid://b0v44cttigmn1" path="res://Scripts/traffic_spawner.gd" id="3_wrm1d"]
+[ext_resource type="PackedScene" uid="uid://b70alnfsy144t" path="res://Scenes/enemyCar.tscn" id="4_3dryh"]
+[ext_resource type="PackedScene" uid="uid://pdc11w7wg435" path="res://UI/end_screen.tscn" id="5_wowpa"]
+[ext_resource type="Script" uid="uid://brs4o75bf77lw" path="res://Scripts/score.gd" id="6_i6g32"]
+[ext_resource type="PackedScene" uid="uid://d1xrw540rieif" path="res://UI/intro_screen.tscn" id="7_1l0tm"]
+[ext_resource type="PackedScene" uid="uid://de35kth658h2k" path="res://UI/choose_difficulty.tscn" id="8_v158k"]
+[ext_resource type="AudioStream" uid="uid://ccla1p7l1af6e" path="res://Assets/Music/Synth Music Mix _ 30-Minute Original Chillwave and Synthwave Compilation [d66IH2Jvmho].mp3" id="9_h4fw4"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_h4fw4"]
+sky_top_color = Color(0.17254902, 0.54509807, 0.5764706, 1)
+sky_horizon_color = Color(0.5176471, 0.7176471, 0.6431373, 1)
+ground_bottom_color = Color(0.17254902, 0.54509807, 0.5764706, 1)
+ground_horizon_color = Color(0.5176471, 0.7176471, 0.6431373, 1)
+energy_multiplier = 0.3
+
+[sub_resource type="Sky" id="Sky_ldgsr"]
+sky_material = SubResource("ProceduralSkyMaterial_h4fw4")
+
+[sub_resource type="Environment" id="Environment_o5yvi"]
+background_mode = 2
+background_color = Color(0.3843, 0.61, 0.61, 0.8509804)
+sky = SubResource("Sky_ldgsr")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="LabelSettings" id="LabelSettings_wowpa"]
+font_size = 31
+
+[node name="Game" type="Node3D" unique_id=644051892]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1055498392]
+transform = Transform3D(-0.2756562, 0.9604167, -0.040168643, 0.8179517, 0.2563072, 0.5150357, 0.5049444, 0.10911677, -0.85622704, 0, 8.307837, -7.2556057)
+light_angular_distance = 6.43
+shadow_enabled = true
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=221581739]
+transform = Transform3D(-0.5691467, 0.23007695, 0.78939, 0.8179517, 0.25630727, 0.5150357, -0.083828576, 0.93881375, -0.3340682, 0, 8.307837, -7.2556057)
+light_angular_distance = 6.43
+shadow_enabled = true
+
+[node name="DirectionalLight3D3" type="DirectionalLight3D" parent="." unique_id=1129577259]
+transform = Transform3D(0.1789883, 0.7374515, -0.6512515, 0.8179517, 0.256307, 0.51503575, 0.5467342, -0.6248776, -0.55732375, 0, 8.307837, -7.2556057)
+light_angular_distance = 6.43
+shadow_enabled = true
+
+[node name="DirectionalLight3D4" type="DirectionalLight3D" parent="." unique_id=267558918]
+transform = Transform3D(0.29738447, -0.9547536, 0.0028416347, 0.81795186, 0.25630668, 0.5150356, -0.49246043, -0.15083927, 0.8571641, 0, 8.307837, -7.2556057)
+light_angular_distance = 6.43
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=642594218]
+environment = SubResource("Environment_o5yvi")
+
+[node name="RoadPiece" parent="." unique_id=1465922977 instance=ExtResource("1_ebmjs")]
+
+[node name="RoadPiece2" parent="." unique_id=1310059264 instance=ExtResource("1_ebmjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -20)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1143755131]
+transform = Transform3D(1, 0, 0, 0, 0.8865753, 0.46258444, 0, -0.46258444, 0.8865753, 0, 1.1236397, 9.210789)
+
+[node name="Player" parent="." unique_id=160153742 instance=ExtResource("2_qxrlw")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0.22, 8.28232)
+
+[node name="TrafficSpawner" type="Node3D" parent="." unique_id=1842380996]
+script = ExtResource("3_wrm1d")
+enemyCarScene = ExtResource("4_3dryh")
+
+[node name="EndScreen" parent="." unique_id=2033719318 instance=ExtResource("5_wowpa")]
+
+[node name="Score" type="CanvasLayer" parent="." unique_id=803208855]
+script = ExtResource("6_i6g32")
+
+[node name="Time" type="Label" parent="Score" unique_id=1054773309]
+offset_right = 197.0
+offset_bottom = 60.0
+text = "Score: "
+label_settings = SubResource("LabelSettings_wowpa")
+
+[node name="IntroScreen" parent="." unique_id=765137531 instance=ExtResource("7_1l0tm")]
+
+[node name="ChooseDifficulty" parent="." unique_id=164301771 instance=ExtResource("8_v158k")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1574209625]
+process_mode = 3
+stream = ExtResource("9_h4fw4")
+autoplay = true

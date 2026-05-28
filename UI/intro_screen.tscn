@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://d1xrw540rieif"]
+
+[ext_resource type="Script" uid="uid://chdili1pxjn8i" path="res://Scripts/intro_screen.gd" id="1_h80ff"]
+[ext_resource type="AudioStream" uid="uid://c3ijjou6g2138" path="res://Assets/Sound Effects/Button Press.mp3" id="2_ysdbs"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_supjf"]
+bg_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_h80ff"]
+font_size = 66
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h80ff"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ysdbs"]
+font_size = 19
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h80ff"]
+bg_color = Color(0.16565639, 0.16565642, 0.16565639, 1)
+border_width_left = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ysdbs"]
+bg_color = Color(0.10747967, 0.10747976, 0.107479684, 1)
+border_width_left = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hdo5h"]
+bg_color = Color(0.12955841, 0.1295585, 0.12955841, 1)
+border_width_left = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_toh1f"]
+bg_color = Color(0.16470589, 0.16470589, 0.16470589, 1)
+border_width_right = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vflde"]
+bg_color = Color(0.10747967, 0.10747976, 0.107479684, 1)
+border_width_right = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sou2j"]
+bg_color = Color(0.12955841, 0.1295585, 0.12955841, 1)
+border_width_right = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="IntroScreen" type="CanvasLayer" unique_id=765137531]
+process_mode = 3
+script = ExtResource("1_h80ff")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=556650561]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.60784316)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=965749874]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=748731022]
+custom_minimum_size = Vector2(400, 200)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_supjf")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer" unique_id=1737193286]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1642269251]
+layout_mode = 2
+text = "Traffic Run"
+label_settings = SubResource("LabelSettings_h80ff")
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=220701541]
+layout_mode = 2
+
+[node name="HSeparator2" type="HSeparator" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=892977215]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_h80ff")
+
+[node name="Instructions" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1919971560]
+layout_mode = 2
+text = "Use Arrow Keys To Move"
+label_settings = SubResource("LabelSettings_ysdbs")
+horizontal_alignment = 1
+
+[node name="HSeparator4" type="HSeparator" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=224828673]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_h80ff")
+
+[node name="HSeparator3" type="HSeparator" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=2081309079]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_h80ff")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=2022629663]
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1667323621]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_h80ff")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ysdbs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hdo5h")
+text = "Play"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=811588937]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_toh1f")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vflde")
+theme_override_styles/hover = SubResource("StyleBoxFlat_sou2j")
+text = "Quit"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1445858648]
+stream = ExtResource("2_ysdbs")
+volume_db = -1.0
+
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

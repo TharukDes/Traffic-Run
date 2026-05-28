@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://de35kth658h2k"]
+
+[ext_resource type="Script" uid="uid://dv72pf1hn2d2g" path="res://Scripts/choose_difficulty.gd" id="1_n8apk"]
+[ext_resource type="AudioStream" uid="uid://c3ijjou6g2138" path="res://Assets/Sound Effects/Button Press.mp3" id="2_xysu8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_41vof"]
+bg_color = Color(0, 0, 0, 0.31764707)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_co6xf"]
+font_size = 45
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n8apk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n8apk"]
+bg_color = Color(0, 0.71, 0.07099993, 0.5058824)
+border_width_left = 60
+border_color = Color(0, 0, 0, 0)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xysu8"]
+bg_color = Color(4.1512772e-07, 0.33812028, 0.015822696, 0.5058824)
+border_width_left = 60
+border_color = Color(0.08, 0.08, 0.08, 0)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ojdii"]
+bg_color = Color(4.3317675e-07, 0.6053828, 0.0552691, 0.5058824)
+border_width_left = 60
+border_color = Color(0.078431375, 0.078431375, 0.078431375, 0)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ouwlj"]
+bg_color = Color(0.71, 0.6992317, 0.06389998, 0.5058824)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_57n3r"]
+bg_color = Color(0.34, 0.33439, 0.0033999968, 0.5058824)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ts82"]
+bg_color = Color(0.61, 0.6000367, 0.012199989, 0.5058824)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ugfa1"]
+bg_color = Color(0.71, 0.06389998, 0.06389998, 0.5058824)
+border_width_right = 60
+border_color = Color(0.078431375, 0.078431375, 0.078431375, 0)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dj2tm"]
+bg_color = Color(0.34, 0.0033999968, 0.0033999968, 0.5058824)
+border_width_right = 60
+border_color = Color(0.078431375, 0.078431375, 0.078431375, 0)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0n825"]
+bg_color = Color(0.61, 0.012199989, 0.012199989, 0.5058824)
+border_width_right = 60
+border_color = Color(0.078431375, 0.078431375, 0.078431375, 0)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="ChooseDifficulty" type="CanvasLayer" unique_id=164301771]
+process_mode = 3
+script = ExtResource("1_n8apk")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1186703672]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.60784316)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=750842351]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=118797349]
+custom_minimum_size = Vector2(600, 130)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_41vof")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer" unique_id=360392395]
+layout_mode = 2
+
+[node name="ChooseText" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=438453882]
+layout_mode = 2
+text = "Choose Difficulty"
+label_settings = SubResource("LabelSettings_co6xf")
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=690039616]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_n8apk")
+
+[node name="HSeparator2" type="HSeparator" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=177468362]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_n8apk")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1612577479]
+layout_mode = 2
+
+[node name="EasyButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1106515126]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_n8apk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xysu8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ojdii")
+text = "Easy"
+
+[node name="MidButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=73444679]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_ouwlj")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_57n3r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1ts82")
+text = "Medium"
+
+[node name="HardButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=2045120402]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_ugfa1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dj2tm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0n825")
+text = "Hard"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=128629986]
+stream = ExtResource("2_xysu8")
+volume_db = -1.0
+
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer/EasyButton" to="." method="_on_easy_button_pressed"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer/MidButton" to="." method="_on_mid_button_pressed"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer/HardButton" to="." method="_on_hard_button_pressed"]

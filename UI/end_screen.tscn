@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://pdc11w7wg435"]
+
+[ext_resource type="Script" uid="uid://b5f4wq1cgp4w4" path="res://Scripts/end_screen.gd" id="1_f6iv1"]
+[ext_resource type="AudioStream" uid="uid://c3ijjou6g2138" path="res://Assets/Sound Effects/Button Press.mp3" id="2_pcng8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c81an"]
+bg_color = Color(0.080783375, 0.08078333, 0.080783345, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_f6iv1"]
+font_size = 53
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f6iv1"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_pcng8"]
+font_size = 23
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f6iv1"]
+bg_color = Color(0.16565639, 0.16565642, 0.16565639, 1)
+border_width_left = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pcng8"]
+bg_color = Color(0.10747967, 0.10747976, 0.107479684, 1)
+border_width_left = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5p2us"]
+bg_color = Color(0.12955841, 0.1295585, 0.12955841, 1)
+border_width_left = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r4sma"]
+bg_color = Color(0.16470589, 0.16470589, 0.16470589, 1)
+border_width_right = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hbqq0"]
+bg_color = Color(0.10747967, 0.10747976, 0.107479684, 1)
+border_width_right = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rx8bq"]
+bg_color = Color(0.12955841, 0.1295585, 0.12955841, 1)
+border_width_right = 50
+border_color = Color(0.08235294, 0.08235294, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="EndScreen" type="CanvasLayer" unique_id=2033719318]
+process_mode = 3
+script = ExtResource("1_f6iv1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=309906954]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.60784316)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=387480183]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=362732432]
+custom_minimum_size = Vector2(400, 175)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_c81an")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer" unique_id=164215223]
+layout_mode = 2
+
+[node name="CrashedText" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1434588597]
+layout_mode = 2
+text = "You Crashed!"
+label_settings = SubResource("LabelSettings_f6iv1")
+horizontal_alignment = 1
+
+[node name="HSeparator3" type="HSeparator" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=451506763]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_f6iv1")
+
+[node name="ScoreText" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1738554618]
+layout_mode = 2
+text = "Score:"
+label_settings = SubResource("LabelSettings_pcng8")
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1115470339]
+layout_mode = 2
+
+[node name="HSeparator2" type="HSeparator" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=477310254]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_f6iv1")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1333669118]
+layout_mode = 2
+
+[node name="RetryButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=782786427]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_f6iv1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pcng8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5p2us")
+text = "Retry"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=840025210]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_r4sma")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_hbqq0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_rx8bq")
+text = "Quit"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1189790413]
+stream = ExtResource("2_pcng8")
+volume_db = -1.0
+
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer/RetryButton" to="." method="_on_retry_button_pressed"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]
